@@ -70,6 +70,10 @@ curl -X POST -H "X-Api-key: $API_KEY" http://127.0.0.1:8084/computers/1/wake
 
 `wake` returns `202 Accepted` with `{"message": "...", "computer_name": "..."}`; `404` for an unknown id, `422` for an invalid MAC/broadcast address in the database, `401` without a valid key.
 
+### 📱 iPhone: one-press wake-up
+
+Wake your PC with the iPhone Action Button, Siri or a Home Screen icon using the built-in Shortcuts app — see [docs/ios-shortcut.md](docs/ios-shortcut.md).
+
 ## Development
 
 ```bash
@@ -135,6 +139,10 @@ docker compose exec db psql -U wol -c \
 curl -H "X-Api-key: $API_KEY" http://127.0.0.1:8084/computers
 curl -X POST -H "X-Api-key: $API_KEY" http://127.0.0.1:8084/computers/1/wake
 ```
+
+### 📱 iPhone: включение одной кнопкой
+
+Включайте ПК кнопкой «Действие», через Siri или иконку на экране «Домой» с помощью приложения «Команды» — инструкция в [docs/ios-shortcut.md](docs/ios-shortcut.md#русский).
 
 ### Разработка
 
